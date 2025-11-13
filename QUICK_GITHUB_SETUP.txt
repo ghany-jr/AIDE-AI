@@ -1,0 +1,45 @@
+QUICK GITHUB SETUP FOR GHANY JR'S ACCOUNT
+==========================================
+
+STEP 1: Install Git (if not installed)
+- Download: https://git-scm.com/download/win
+- Install and restart terminal
+
+STEP 2: Open PowerShell in project folder
+- Navigate to: C:\Users\beryl\Downloads\aide
+
+STEP 3: Run these commands:
+
+git init
+git add .
+git commit -m "Initial commit: aide - AI-powered financial assistant"
+
+STEP 4: Create repo on GitHub
+- Go to: https://github.com
+- Login to GHANY JR's account
+- Click "+" → "New repository"
+- Name: aide
+- Description: AI-powered financial assistant for students
+- Choose Public or Private
+- DO NOT initialize with README
+- Click "Create repository"
+
+STEP 5: Connect and push (replace USERNAME):
+
+git remote add origin https://github.com/USERNAME/aide.git
+git branch -M main
+git push -u origin main
+
+STEP 6: When prompted for password:
+- Username: GHANY JR's GitHub username
+- Password: Use Personal Access Token (not account password)
+  - Create token: GitHub → Settings → Developer settings → Personal access tokens
+  - Give "repo" permissions
+  - Copy token and paste as password
+
+DONE! Your code is now on GitHub! 🎉
+
+ALTERNATIVE: Use GitHub Desktop (Easier)
+- Download: https://desktop.github.com/
+- Install, sign in, add repository, publish
+

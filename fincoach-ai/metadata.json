@@ -1,0 +1,7 @@
+{
+  "name": "FinCoach AI",
+  "description": "An AI-powered money mentor for African students, providing personalized financial advice, real-time voice conversations, budget analysis, and audio transcription services.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}

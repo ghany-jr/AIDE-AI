@@ -1,0 +1,39 @@
+═══════════════════════════════════════════════════════════════
+  QUICK GUIDE: Push AIDE to GitHub
+═══════════════════════════════════════════════════════════════
+
+STEP 1: Install Git
+────────────────────
+1. Download: https://git-scm.com/download/win
+2. Install (use defaults)
+3. RESTART PowerShell
+
+STEP 2: Run the Script
+───────────────────────
+In PowerShell, run:
+    .\push-to-github.ps1
+
+OR manually run these commands:
+───────────────────────────────
+git init
+git add .
+git status                    (verify .env is NOT listed)
+git commit -m "Initial commit: AI-powered financial assistant"
+git remote add origin https://github.com/ghany-jr/AIDE-AI.git
+git branch -M main
+git push -u origin main
+
+STEP 3: Authentication
+───────────────────────
+When asked for credentials:
+  Username: ghany-jr
+  Password: [Use Personal Access Token - NOT your GitHub password]
+
+Create token:
+  1. Go to: https://github.com/settings/tokens
+  2. Generate new token (classic)
+  3. Select "repo" scope
+  4. Copy token and use as password
+
+═══════════════════════════════════════════════════════════════
+

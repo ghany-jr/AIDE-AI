@@ -1,0 +1,5 @@
+{
+  "name": "Budget Analyzer AI",
+  "description": "An intelligent budget analyzer that reviews your income and expenses, provides a spending summary, and offers actionable tips to improve your savings, powered by Gemini. Features include text-to-speech for analysis and web-grounded research for extra savings tips.",
+  "requestFramePermissions": []
+}
