@@ -58,10 +58,7 @@
 4. **Run the dev server:**
    ```bash
    npm run dev
-   ```
-
-5. **Open your browser:**
-   Navigate to the URL shown (usually http://localhost:5173)
+   
 
 ## 🏗️ Architecture
 
@@ -101,7 +98,3 @@ src/
 - Firebase (Auth, Firestore)
 - Google Gemini API
 - CSS3 (no framework dependencies)
-
----
-
-Built with ❤️ for students • Powered by AI 🚀
